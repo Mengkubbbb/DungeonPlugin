@@ -1,0 +1,31 @@
+# DungeonRTP ข้อความภาษาไทย
+prefix: "<gold>DungeonRTP</gold> <dark_gray>»</dark_gray> "
+
+general:
+  no-permission: "<red>คุณไม่มีสิทธิ์ใช้งานคำสั่งนี้"
+  player-only: "<red>คำสั่งนี้ใช้ได้เฉพาะผู้เล่นในเกมเท่านั้น"
+
+rtp:
+  no-worlds: "<red>ยังไม่ได้ตั้งค่าโลกสำหรับ RTP ใน config.yml"
+  world-missing: "<red>ไม่พบโลก <white><world></white> บนเซิร์ฟเวอร์นี้"
+  already: "<red>กำลังสุ่มวาร์ปอยู่แล้ว กรุณารอสักครู่"
+  cooldown: "<red>กรุณารอ <white><seconds> วินาที</white> ก่อนใช้ <white><world></white> อีกครั้ง"
+  warmup: "<gray>กำลังสุ่มวาร์ปไป <white><world></white> ใน <white><seconds> วินาที</white> อย่าขยับ"
+  cancelled-move: "<red>ยกเลิกการสุ่มวาร์ป: คุณขยับตัว"
+  cancelled-damage: "<red>ยกเลิกการสุ่มวาร์ป: คุณได้รับความเสียหาย"
+  no-safe-location: "<red>ไม่พบพื้นที่ปลอดภัยใน <white><world></white> กรุณาลองใหม่ภายหลัง"
+  failed: "<red>สุ่มวาร์ปไม่สำเร็จ กรุณาลองอีกครั้ง"
+  success: "<green>คุณถูกสุ่มวาร์ปใน <white><world></white> แล้ว"
+
+dialog:
+  title:
+    worlds: "สุ่มวาร์ป"
+  body:
+    header: "<gray>เลือกโลกที่ต้องการให้ระบบสุ่มหาจุดปลอดภัยให้"
+    world: "<gold><world></gold>\n<gray>ขนาดโลก: <white><size> × <size> Blocks</white>\n<dark_gray><description><status>"
+    world-missing: " (ไม่พบโลก)"
+  tooltip:
+    world: "<gray><description>\n<gray>ขนาดโลก: <white><size> × <size> Blocks</white>"
+  button:
+    world: "<world>"
+    close: "ปิด"

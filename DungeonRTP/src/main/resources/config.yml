@@ -1,0 +1,86 @@
+# DungeonRTP configuration
+# Developed by Dungeon Studio - https://dungeonstudio.dev
+#
+# Every world below is shown in the /rtp dialog. size is the full width of the
+# random area in blocks (10,000 = 10,000 x 10,000, i.e. a 5,000 block radius).
+
+language: en
+
+rtp:
+  # Seconds the player waits before the random search starts (0 = instant).
+  warmup-seconds: 3
+  cancel-on-move: true
+  cancel-on-damage: true
+  # Default number of random positions tried before giving up.
+  max-attempts: 24
+  # Vertical search bounds used when a world does not set its own.
+  default-min-y: -64
+  default-max-y: 320
+
+dialogs:
+  # 2 columns keeps the four world buttons in a 2x2 grid.
+  columns: 2
+
+worlds:
+  build:
+    enabled: true
+    world: world
+    display-name: "Build World"
+    description: "Safe land for building your base."
+    icon: GRASS_BLOCK
+    size: 10000
+    permission: dungeonrtp.world.build
+    cooldown-seconds: 120
+    max-attempts: 24
+    min-y: -64
+    max-y: 320
+    center-x: 0
+    center-z: 0
+
+  resource:
+    enabled: true
+    world: world_resource
+    display-name: "Resource World"
+    description: "Gathering area, reset regularly."
+    icon: IRON_PICKAXE
+    size: 20000
+    permission: dungeonrtp.world.resource
+    cooldown-seconds: 60
+    max-attempts: 32
+    min-y: -64
+    max-y: 320
+    center-x: 0
+    center-z: 0
+
+  nether:
+    enabled: true
+    world: world_nether
+    display-name: "Nether"
+    description: "Dangerous, but rich in resources."
+    icon: NETHERRACK
+    size: 5000
+    permission: dungeonrtp.world.nether
+    cooldown-seconds: 120
+    max-attempts: 32
+    # Stay below the bedrock roof.
+    min-y: 32
+    max-y: 120
+    center-x: 0
+    center-z: 0
+
+  end:
+    enabled: true
+    world: world_the_end
+    display-name: "The End"
+    description: "Outer islands of the End."
+    icon: END_STONE
+    size: 5000
+    permission: dungeonrtp.world.end
+    cooldown-seconds: 120
+    max-attempts: 32
+    min-y: 0
+    max-y: 100
+    center-x: 0
+    center-z: 0
+
+debug: false

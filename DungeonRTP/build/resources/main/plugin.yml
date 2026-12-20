@@ -1,0 +1,25 @@
+name: DungeonRTP
+version: '2.0.0'
+main: dev.dungeonstudio.dungeonrtp.DungeonRtpPlugin
+api-version: '1.21'
+description: Native Minecraft Dialog random teleport for Paper and Folia.
+author: Dungeon Studio
+website: https://dungeonstudio.dev
+folia-supported: true
+depend: [DungeonCore]
+permissions:
+  dungeonrtp.use:
+    description: Use /rtp and open the world picker.
+    default: true
+  dungeonrtp.world.build:
+    description: Random teleport in the build world.
+    default: true
+  dungeonrtp.world.resource:
+    description: Random teleport in the resource world.
+    default: true
+  dungeonrtp.world.nether:
+    description: Random teleport in the Nether.
+    default: true
+  dungeonrtp.world.end:
+    description: Random teleport in The End.
+    default: true

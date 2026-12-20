@@ -1,0 +1,16 @@
+name: DungeonTPA
+version: '${version}'
+main: dev.dungeonstudio.dungeontpa.DungeonTpaPlugin
+api-version: '1.21'
+description: Native Minecraft Dialog teleport requests for Paper and Folia.
+author: Dungeon Studio
+website: https://dungeonstudio.dev
+folia-supported: true
+depend: [DungeonCore]
+permissions:
+  dungeontpa.use:
+    description: Open the /tpa menu and send teleport requests.
+    default: true
+  dungeontpa.bypass.cooldown:
+    description: Send teleport requests without the anti-spam cooldown.
+    default: op

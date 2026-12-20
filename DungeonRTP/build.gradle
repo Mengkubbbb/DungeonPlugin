@@ -1,0 +1,27 @@
+plugins {
+    id 'java'
+}
+
+description = 'DungeonRTP - native dialog random teleport for Paper and Folia'
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT'
+    // Provided by the DungeonCore plugin at runtime; never bundled into this jar.
+    compileOnly project(':DungeonCore')
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+processResources {
+    filesMatching('plugin.yml') {
+        expand(version: project.version)
+    }
+}

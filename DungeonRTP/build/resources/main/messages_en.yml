@@ -1,0 +1,32 @@
+# DungeonRTP messages (English)
+# MiniMessage formatting: https://docs.advntr.dev/minimessage/format.html
+prefix: "<gold>DungeonRTP</gold> <dark_gray>»</dark_gray> "
+
+general:
+  no-permission: "<red>You do not have permission to do that."
+  player-only: "<red>This command can only be used by a player."
+
+rtp:
+  no-worlds: "<red>No RTP world is configured. Check config.yml."
+  world-missing: "<red>World <white><world></white> is not loaded on this server."
+  already: "<red>A random teleport is already in progress."
+  cooldown: "<red>Please wait <white><seconds>s</white> before using <white><world></white> again."
+  warmup: "<gray>Random teleporting to <white><world></white> in <white><seconds>s</white>. Do not move."
+  cancelled-move: "<red>Random teleport cancelled: you moved."
+  cancelled-damage: "<red>Random teleport cancelled: you took damage."
+  no-safe-location: "<red>Could not find a safe spot in <white><world></white>. Try again later."
+  failed: "<red>Random teleport failed. Try again."
+  success: "<green>You were randomly teleported in <white><world></white>."
+
+dialog:
+  title:
+    worlds: "Random Teleport"
+  body:
+    header: "<gray>Choose a world to be teleported to a random safe spot."
+    world: "<gold><world></gold>\n<gray>World size: <white><size> × <size> Blocks</white>\n<dark_gray><description><status>"
+    world-missing: " (not loaded)"
+  tooltip:
+    world: "<gray><description>\n<gray>World size: <white><size> × <size> Blocks</white>"
+  button:
+    world: "<world>"
+    close: "Close"

@@ -1,0 +1,61 @@
+# DungeonTPA messages (English)
+# MiniMessage formatting: https://docs.advntr.dev/minimessage/format.html
+prefix: "<gold>DungeonTPA</gold> <dark_gray>»</dark_gray> "
+
+general:
+  no-permission: "<red>You do not have permission to do that."
+  player-only: "<red>This command can only be used by a player."
+  player-not-found: "<red>Player <white><player></white> is not online."
+
+list:
+  empty: "<gray>No other players are online right now."
+
+type:
+  tpa: "TPA"
+  tpahere: "TPAHere"
+
+request:
+  sent: "<gray>Sent a <white><type></white> request to <white><player></white>. Waiting for a reply…"
+  received: "<gold>Player <white><player></white> wants <white><type></white>."
+  open-button: "<green><u>Click to accept / deny</u></green>"
+  open-hover: "<gray>Open the request dialog"
+  cooldown: "<red>Please wait <white><seconds>s</white> before sending another request."
+  self: "<red>You cannot send a request to yourself."
+  expired: "<gray>Your request to <white><player></white> expired."
+  not-found: "<red>That request is no longer valid."
+  accepted: "<green>You accepted <white><player></white>'s request."
+  accepted-other: "<green><player></green> accepted your request."
+  denied: "<gray>You denied <white><player></white>'s request."
+  denied-other: "<red><player></red> denied your request."
+
+teleport:
+  arrived: "<green>You teleported to <white><player></white>."
+  received: "<green><player></green> teleported to you."
+  failed: "<red>Teleport failed. Try again."
+  world-blocked: "<red>Teleports are not allowed in that world."
+  player-offline: "<red>That player is no longer online."
+
+dialog:
+  title:
+    players: "Choose a player"
+    type: "Teleport type"
+    confirm: "Confirm teleport"
+    incoming: "Teleport request"
+  body:
+    players: "<gray><count> player(s) online · page <page>/<pages>"
+    type: "<gray>How do you want to teleport with <white><player></white>?"
+    confirm: "<gray>Send a <white><type></white> request to <white><player></white>?"
+    incoming: "<gray>Player <white><player></white> wants <white><type></white> with you."
+  tooltip:
+    player: "<gray>Send a teleport request to <white><player></white>"
+  button:
+    tpa: "TPA"
+    tpahere: "TPAHere"
+    confirm: "Confirm"
+    accept: "Accept"
+    deny: "Deny"
+    back: "Back"
+    cancel: "Cancel"
+    previous: "Previous"
+    next: "Next"
+    close: "Close"

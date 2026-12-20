@@ -1,0 +1,60 @@
+# DungeonTPA ข้อความภาษาไทย
+prefix: "<gold>DungeonTPA</gold> <dark_gray>»</dark_gray> "
+
+general:
+  no-permission: "<red>คุณไม่มีสิทธิ์ใช้งานคำสั่งนี้"
+  player-only: "<red>คำสั่งนี้ใช้ได้เฉพาะผู้เล่นในเกมเท่านั้น"
+  player-not-found: "<red>ผู้เล่น <white><player></white> ไม่ได้ออนไลน์อยู่"
+
+list:
+  empty: "<gray>ตอนนี้ไม่มีผู้เล่นคนอื่นออนไลน์อยู่"
+
+type:
+  tpa: "TPA"
+  tpahere: "TPAHere"
+
+request:
+  sent: "<gray>ส่งคำขอ <white><type></white> ไปยัง <white><player></white> แล้ว รอการตอบกลับ…"
+  received: "<gold>ผู้เล่น <white><player></white> ต้องการ <white><type></white>"
+  open-button: "<green><u>คลิกเพื่อยืนยัน/ไม่ยืนยัน</u></green>"
+  open-hover: "<gray>เปิดหน้าต่างคำขอ"
+  cooldown: "<red>กรุณารอ <white><seconds> วินาที</white> ก่อนส่งคำขออีกครั้ง"
+  self: "<red>คุณไม่สามารถส่งคำขอหาตัวเองได้"
+  expired: "<gray>คำขอไปยัง <white><player></white> หมดอายุแล้ว"
+  not-found: "<red>คำขอนี้ไม่สามารถใช้งานได้แล้ว"
+  accepted: "<green>คุณยอมรับคำขอของ <white><player></white> แล้ว"
+  accepted-other: "<green><player></green> ยอมรับคำขอของคุณแล้ว"
+  denied: "<gray>คุณไม่ยอมรับคำขอของ <white><player></white>"
+  denied-other: "<red><player></red> ไม่ยอมรับคำขอของคุณ"
+
+teleport:
+  arrived: "<green>คุณวาร์ปไปหา <white><player></white> แล้ว"
+  received: "<green><player></green> วาร์ปมาหาคุณแล้ว"
+  failed: "<red>วาร์ปไม่สำเร็จ กรุณาลองอีกครั้ง"
+  world-blocked: "<red>ไม่สามารถวาร์ปในโลกนั้นได้"
+  player-offline: "<red>ผู้เล่นคนนั้นออฟไลน์แล้ว"
+
+dialog:
+  title:
+    players: "เลือกผู้เล่น"
+    type: "ประเภทการวาร์ป"
+    confirm: "ยืนยันการวาร์ป"
+    incoming: "คำขอวาร์ป"
+  body:
+    players: "<gray>มีผู้เล่นออนไลน์ <count> คน · หน้า <page>/<pages>"
+    type: "<gray>คุณต้องการวาร์ปกับ <white><player></white> แบบไหน?"
+    confirm: "<gray>ส่งคำขอ <white><type></white> ไปยัง <white><player></white>?"
+    incoming: "<gray>ผู้เล่น <white><player></white> ต้องการ <white><type></white> กับคุณ"
+  tooltip:
+    player: "<gray>ส่งคำขอวาร์ปไปยัง <white><player></white>"
+  button:
+    tpa: "TPA"
+    tpahere: "TPAHere"
+    confirm: "ยืนยัน"
+    accept: "ยอมรับ"
+    deny: "ไม่ยอมรับ"
+    back: "ย้อนกลับ"
+    cancel: "ยกเลิก"
+    previous: "ก่อนหน้า"
+    next: "ถัดไป"
+    close: "ปิด"

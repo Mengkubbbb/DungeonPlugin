@@ -1,0 +1,21 @@
+# DungeonTPA configuration
+# Developed by Dungeon Studio - https://dungeonstudio.dev
+
+# en or th. A matching messages_<language>.yml is created in this folder.
+language: en
+
+request:
+  # Seconds an unanswered request stays valid.
+  timeout-seconds: 60
+  # Seconds a player must wait before sending another request (0 disables it).
+  cooldown-seconds: 10
+
+dialogs:
+  # Player cards per page (3 columns).
+  players-per-page: 9
+
+teleport:
+  # Empty list = every world is allowed.
+  allowed-worlds: []
+
+debug: false
